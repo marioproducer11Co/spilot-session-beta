@@ -1,11 +1,14 @@
 # SPilot Session — beta para Mac
 
-Descarga el `.dmg` de tu Mac desde [la última versión](../../releases/latest):
+## Descargar (beta 5)
 
-- **Apple Silicon (M1, M2, M3…):** el que termina en `arm64.dmg`.
-- **Intel:** el que termina en `x64.dmg`.
+### [⬇️ Mac con Apple Silicon (M1, M2, M3…)](https://github.com/marioproducer11Co/spilot-session-beta/releases/latest/download/SPilot-Session-0.2.0-beta.5-arm64.dmg)
 
-Para saber cuál es: menú  → Acerca de este Mac.
+### [⬇️ Mac con Intel](https://github.com/marioproducer11Co/spilot-session-beta/releases/latest/download/SPilot-Session-0.2.0-beta.5-x64.dmg)
+
+Para saber cuál es la tuya: menú  → Acerca de este Mac.
+
+## Instalar
 
 1. Abre el `.dmg` y arrastra SPilot Session a Aplicaciones.
 2. Ábrela. macOS la bloqueará: cierra el aviso.
