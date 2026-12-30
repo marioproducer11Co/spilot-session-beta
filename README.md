@@ -1,2 +1,11 @@
-# spilot-session-beta
-Instaladores de la beta de SPilot Session (sin código fuente)
+# SPilot Session — beta para Mac
+
+Descarga el archivo `.dmg` desde [la última versión](../../releases/latest).
+
+1. Abre el `.dmg` y arrastra SPilot Session a Aplicaciones.
+2. Ábrela. macOS la bloqueará: cierra el aviso.
+3. Ve a Ajustes del Sistema → Privacidad y seguridad, baja y pulsa **Abrir de todos modos**.
+4. Cuando pida permiso de **Accesibilidad**, actívalo.
+
+Las siguientes versiones se instalan desde la propia app. Prueba primero con una copia de tus sesiones.
+Si algo falla, envía una captura, tu versión de macOS y la de Pro Tools a quien te invitó.
