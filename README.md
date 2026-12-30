@@ -1,10 +1,10 @@
 # SPilot Session — beta para Mac
 
-## Descargar (beta 5)
+## Descargar (beta 6)
 
-### [⬇️ Mac con Apple Silicon (M1, M2, M3…)](https://github.com/marioproducer11Co/spilot-session-beta/releases/latest/download/SPilot-Session-0.2.0-beta.5-arm64.dmg)
+### [⬇️ Mac con Apple Silicon (M1, M2, M3…)](https://github.com/marioproducer11Co/spilot-session-beta/releases/latest/download/SPilot-Session-0.2.0-beta.6-arm64.dmg)
 
-### [⬇️ Mac con Intel](https://github.com/marioproducer11Co/spilot-session-beta/releases/latest/download/SPilot-Session-0.2.0-beta.5-x64.dmg)
+### [⬇️ Mac con Intel](https://github.com/marioproducer11Co/spilot-session-beta/releases/latest/download/SPilot-Session-0.2.0-beta.6-x64.dmg)
 
 Para saber cuál es la tuya: menú  → Acerca de este Mac.
 
