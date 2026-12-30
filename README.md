@@ -1,6 +1,11 @@
 # SPilot Session — beta para Mac
 
-Descarga el archivo `.dmg` desde [la última versión](../../releases/latest).
+Descarga el `.dmg` de tu Mac desde [la última versión](../../releases/latest):
+
+- **Apple Silicon (M1, M2, M3…):** el que termina en `arm64.dmg`.
+- **Intel:** el que termina en `x64.dmg`.
+
+Para saber cuál es: menú  → Acerca de este Mac.
 
 1. Abre el `.dmg` y arrastra SPilot Session a Aplicaciones.
 2. Ábrela. macOS la bloqueará: cierra el aviso.
